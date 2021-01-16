@@ -27,3 +27,26 @@ Please stop the QA instance of the bot after joining the server.
 Acquire the current bot access token, necessary to log in to discord from the discord channel `bot-dev-guide`. Please do not communicate this token to people outside the project.
 
 Then run `python main.py <BOT_TOKEN>` (replace <BOT_TOKEN> with the actual token) in the project root to start the AI. You should now be able to see the AI being online in the dev server.
+
+## (Optional) VSCode Launch Target
+It is recommended to use a launch target to launch the AI instead of launching it from the command line. A launch target enables you to use breakpoints in VSCode and also makes it easier to launch, stop and restart it.
+
+Put the following into `.vscode/launch.json` in the project directory.
+```json
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Launch AI",
+            "type": "python",
+            "request": "launch",
+            "program": "main.py",
+            "console": "internalConsole",
+            "args": ["<BOT_TOKEN>"],
+        }
+    ]
+}
+```
