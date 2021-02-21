@@ -1,10 +1,5 @@
 Welcome to the HexCorpDiscordAI wiki!
 
-[Project setup](Project-setup)
-
-[Kanban board guide](kanban-board-guide)
-
-# Architecture
-* [Message event handling](Message-event-handling)
-* [Database](Database)
-* [Logging](Logging)
+There are two major parts to this wiki:
+* [Development Documentation](Development/Home)
+* [User Manual](User-Manual/Home)
