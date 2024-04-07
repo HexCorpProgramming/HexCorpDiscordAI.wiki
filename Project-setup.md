@@ -37,12 +37,20 @@ Put the following into `.vscode/launch.json` in the project directory.
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Launch AI",
-            "type": "python",
+            "name": "Debug Application",
+            "type": "debugpy",
             "request": "launch",
-            "program": "main.py",
-            "console": "internalConsole",
-            "args": ["<BOT_TOKEN>"],
+            "module": "main",
+            "justMyCode": false,
+            "args": ["<BOT_TOKEN>"]
+        },
+        {
+            "name": "Debug Unit Tests",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "unittest",
+            "justMyCode": false,
+            "args": ["test/test_<...>.py"]
         }
     ]
 }
